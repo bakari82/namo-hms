@@ -1,0 +1,50 @@
+// Curated subset of commonly-used ICD-10 codes for a Kenyan general
+// hospital OPD. Not the full WHO ICD-10 terminology set — there is no
+// dedicated lookup table in the schema (diagnoses.icd10_code/description
+// are stored directly per visit), so this is a static, searchable
+// reference list rather than a database-backed terminology service.
+export const ICD10_CODES = [
+  { code: "B54", description: "Malaria, unspecified" },
+  { code: "A01.0", description: "Typhoid fever" },
+  { code: "J06.9", description: "Upper respiratory tract infection, unspecified" },
+  { code: "J18.9", description: "Pneumonia, unspecified organism" },
+  { code: "J45.9", description: "Asthma, unspecified" },
+  { code: "I10", description: "Essential (primary) hypertension" },
+  { code: "E11.9", description: "Type 2 diabetes mellitus without complications" },
+  { code: "E10.9", description: "Type 1 diabetes mellitus without complications" },
+  { code: "N39.0", description: "Urinary tract infection, site not specified" },
+  { code: "A09", description: "Gastroenteritis and colitis of unspecified origin" },
+  { code: "K29.7", description: "Gastritis, unspecified" },
+  { code: "K21.9", description: "Gastro-oesophageal reflux disease without oesophagitis" },
+  { code: "R10.4", description: "Other and unspecified abdominal pain" },
+  { code: "R51", description: "Headache" },
+  { code: "R50.9", description: "Fever, unspecified" },
+  { code: "M79.1", description: "Myalgia" },
+  { code: "M54.5", description: "Low back pain" },
+  { code: "B86", description: "Scabies" },
+  { code: "L23.9", description: "Allergic contact dermatitis, unspecified cause" },
+  { code: "J02.9", description: "Acute pharyngitis, unspecified" },
+  { code: "J01.9", description: "Acute sinusitis, unspecified" },
+  { code: "H66.9", description: "Otitis media, unspecified" },
+  { code: "H10.9", description: "Conjunctivitis, unspecified" },
+  { code: "O26.9", description: "Pregnancy-related condition, unspecified" },
+  { code: "Z34.9", description: "Supervision of normal pregnancy, unspecified" },
+  { code: "A90", description: "Dengue fever" },
+  { code: "B50.9", description: "Plasmodium falciparum malaria, unspecified" },
+  { code: "N18.9", description: "Chronic kidney disease, unspecified" },
+  { code: "I50.9", description: "Heart failure, unspecified" },
+  { code: "G43.9", description: "Migraine, unspecified" },
+  { code: "F41.1", description: "Generalized anxiety disorder" },
+  { code: "F32.9", description: "Major depressive disorder, single episode, unspecified" },
+  { code: "S00-T98", description: "Injury, poisoning, or other external cause" },
+  { code: "T14.9", description: "Injury, unspecified" },
+  { code: "L02.9", description: "Cutaneous abscess, furuncle and carbuncle, unspecified" },
+  { code: "B37.9", description: "Candidiasis, unspecified" },
+  { code: "A63.0", description: "Anogenital (venereal) warts" },
+  { code: "B20", description: "HIV disease" },
+  { code: "Z21", description: "Asymptomatic HIV infection status" },
+  { code: "K35.80", description: "Acute appendicitis, unspecified" },
+  { code: "K80.20", description: "Calculus of gallbladder without cholecystitis" },
+] as const;
+
+export type Icd10Entry = (typeof ICD10_CODES)[number];
